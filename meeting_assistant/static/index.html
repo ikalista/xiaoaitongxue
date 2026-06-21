@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>小黄同学会议助手</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #f6f7f9;
+        color: #1f2937;
+      }
+      main {
+        max-width: 920px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+      .panel {
+        background: #fff;
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        padding: 24px;
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+      }
+      .actions {
+        display: flex;
+        gap: 12px;
+        margin: 20px 0;
+      }
+      button {
+        border: 0;
+        border-radius: 10px;
+        padding: 10px 16px;
+        background: #2563eb;
+        color: white;
+        cursor: pointer;
+        font-size: 15px;
+      }
+      button.secondary {
+        background: #6b7280;
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+      .status {
+        display: inline-flex;
+        border-radius: 999px;
+        padding: 6px 12px;
+        background: #eef2ff;
+        color: #3730a3;
+      }
+      .log {
+        height: 420px;
+        overflow: auto;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        padding: 14px;
+        background: #fafafa;
+      }
+      .line {
+        margin: 0 0 10px;
+        line-height: 1.6;
+      }
+      .muted {
+        color: #6b7280;
+      }
+      .answer {
+        color: #047857;
+      }
+      .error {
+        color: #b91c1c;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="panel">
+        <h1>小黄同学会议助手</h1>
+        <p class="muted">点击开始后持续转写会议。说“小黄同学”即可唤醒并提问。</p>
+        <div class="status" id="status">未开始</div>
+        <div class="actions">
+          <button id="startBtn">开始会议</button>
+          <button class="secondary" id="stopBtn" disabled>停止会议</button>
+        </div>
+        <div class="log" id="log"></div>
+      </div>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+---
+description: Require tests before behavior changes
+alwaysApply: true
+---
+
+# Test First
+
+- Before changing behavior, first add or update a focused test that captures the desired behavior or regression.
+- Run the relevant test command before and after implementation. Prefer `make test` for this project.
+- If a change cannot be covered by an automated test, state why before making the change and provide the closest manual verification.
+- Keep tests small and specific to the user-visible behavior, especially for assistant state transitions, wake-word handling, subtitle events, and WebSocket lifecycle behavior.
